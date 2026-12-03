@@ -47,7 +47,8 @@ window.EVENTO = {
     gabriel: "Gabriel Ramos",
     ana:     "Ana Paula Gálvez",
     akemi:   "Akemi Toma",
-    tornada: "asistentes de Tornada (precio S/ 35)"
+    tornada: "asistentes de Tornada (precio S/ 35)",
+    britanico: "volante del Británico"
     // [AGREGA MÁS AQUÍ]
   },
 
