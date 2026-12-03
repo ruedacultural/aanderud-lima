@@ -46,7 +46,8 @@ window.EVENTO = {
     mark:    "Mark Aanderud",
     gabriel: "Gabriel Ramos",
     ana:     "Ana Paula Gálvez",
-    akemi:   "Akemi Toma"
+    akemi:   "Akemi Toma",
+    tornada: "asistentes de Tornada (precio S/ 35)"
     // [AGREGA MÁS AQUÍ]
   },
 
