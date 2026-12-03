@@ -346,3 +346,5 @@ figure{ margin: 0; }
 .precio--promo .precio__monto{ color: #fff !important; }
 .precio--promo .precio__monto s{ font-family: var(--f-texto); font-size: 1rem; opacity: .7; margin-left: 6px; }
 .precio--promo .precio__nombre, .precio--promo .precio__nota{ color: #FBE3E6 !important; }
+
+.nota-consumo{ margin: 14px 0 0; font-size: .92rem; color: #4A4641; background: #fff; border-left: 3px solid var(--carmin); padding: 10px 14px; border-radius: 6px; max-width: 680px; }
